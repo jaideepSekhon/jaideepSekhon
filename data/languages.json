@@ -1,13 +1,13 @@
 {
   "languages": {
-    "Java": 199397,
-    "JavaScript": 42811,
+    "Java": 25784,
+    "JavaScript": 42381,
     "CSS": 13210,
     "Dockerfile": 490,
     "HTML": 14182,
     "Python": 1176
   },
-  "updated": "2026-12-08 08:17 UTC",
+  "updated": "2026-12-08 20:33 UTC",
   "includePrivate": false,
   "basis": "github-code-bytes"
 }
